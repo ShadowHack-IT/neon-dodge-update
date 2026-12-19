@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 99,
-  "latestVersionName": "1.2.0-test",
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1.0",
   "forceUpdate": false,
   "updateUrl": "https://shadowhack-it.itch.io/",
-  "notesId": "Uji coba sistem update otomatis.\n• Popup neon gelap aktif\n• Mengarah ke halaman itch.io",
-  "notesEn": "Auto-update system test.\n• Dark neon popup active\n• Redirects to itch.io page"
+  "notesId": "Rilis v1.1.0:\n• Mode kesulitan (Easy, Normal, Hard)\n• Sistem pencapaian & hadiah kosmetik\n• Skin animasi & bentuk inti baru\n• Sensitivitas geser & opsi rintangan laser\n• Sistem cek update otomatis",
+  "notesEn": "Release v1.1.0:\n• Difficulty modes (Easy, Normal, Hard)\n• Achievements & cosmetic rewards\n• New animated skins & core shapes\n• Touch sensitivity & laser obstacle toggle\n• Automatic update checker"
 }
