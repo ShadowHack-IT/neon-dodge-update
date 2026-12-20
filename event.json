@@ -7,8 +7,7 @@
   "titleEn": "NEW YEAR EVENT",
   "descId": "Coba gratis skin emoji selama event, dan tembus skor 100 untuk menyimpannya permanen!",
   "descEn": "Try the emoji skin free during the event, and reach score 100 to keep it forever!",
-  "startTimeUtc": "2026-12-19T00:00:00Z"
-  ,
+  "startTimeUtc": "2026-12-19T00:00:00Z",
   "endTimeUtc": "2027-01-05T23:59:59Z",
   "rewardMode": "TRIAL_AND_PERMANENT",
   "missionType": "SCORE_SINGLE_RUN",
