@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "eventId": "new_year_2027",
+  "showUpcomingTeaser": true,
+  "autoPopupOnce": true,
+  "titleId": "EVENT TAHUN BARU",
+  "titleEn": "NEW YEAR EVENT",
+  "descId": "Coba gratis skin emoji selama event, dan tembus skor 100 untuk menyimpannya permanen!",
+  "descEn": "Try the emoji skin free during the event, and reach score 100 to keep it forever!",
+  "startTimeUtc": "2026-12-28T00:00:00Z",
+  "endTimeUtc": "2027-01-05T23:59:59Z",
+  "rewardMode": "TRIAL_AND_PERMANENT",
+  "missionType": "SCORE_SINGLE_RUN",
+  "missionTarget": 100,
+  "difficultyFilter": "ANY",
+  "skin": {
+    "id": "emoji_fireworks_2027",
+    "emoji": "🎆",
+    "nameId": "KEMBANG API",
+    "nameEn": "FIREWORKS",
+    "accentHex": "#FFD166",
+    "secondaryHex": "#FF4D6D",
+    "rotationMode": "STATIC",
+    "glowEnabled": true
+  }
+}
