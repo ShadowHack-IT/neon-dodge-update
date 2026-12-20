@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1.0",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2.0",
   "forceUpdate": false,
   "updateUrl": "https://shadowhack-it.itch.io/",
-  "notesId": "Rilis v1.1.0:\n• Mode kesulitan (Easy, Normal, Hard)\n• Sistem pencapaian & hadiah kosmetik\n• Skin animasi & bentuk inti baru\n• Sensitivitas geser & opsi rintangan laser\n• Sistem cek update otomatis",
-  "notesEn": "Release v1.1.0:\n• Difficulty modes (Easy, Normal, Hard)\n• Achievements & cosmetic rewards\n• New animated skins & core shapes\n• Touch sensitivity & laser obstacle toggle\n• Automatic update checker"
+  "notesId": "Rilis v1.2.0:\n• Mode Event online & dialog 2 tab (Event Aktif & Koleksi)\n• Skin emoji ber-aura neon (3 mode gerak, hitbox tetap standar)\n• 4 mode hadiah event & arsip koleksi permanen offline\n• Notifikasi lokal opsional anti-spam (ID/EN) + sakelar di Pengaturan\n• Slot skin event terpisah agar skin klasik tetap aman",
+  "notesEn": "Release v1.2.0:\n• Live Event mode & 2-tab dialog (Active Event & Collection)\n• Neon-styled emoji skins (3 motion modes, standard hitbox)\n• 4 event reward modes & permanent offline collection archive\n• Optional anti-spam local reminders (ID/EN) + Settings toggle\n• Separate event skin slot to keep classic skins safe"
 }
