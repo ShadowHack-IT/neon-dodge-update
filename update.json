@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2.0",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.2.1",
   "forceUpdate": false,
   "updateUrl": "https://shadowhack-it.itch.io/",
-  "notesId": "Rilis v1.2.0:\n• Mode Event online & dialog 2 tab (Event Aktif & Koleksi)\n• Skin emoji ber-aura neon (3 mode gerak, hitbox tetap standar)\n• 4 mode hadiah event & arsip koleksi permanen offline\n• Notifikasi lokal opsional anti-spam (ID/EN) + sakelar di Pengaturan\n• Slot skin event terpisah agar skin klasik tetap aman",
-  "notesEn": "Release v1.2.0:\n• Live Event mode & 2-tab dialog (Active Event & Collection)\n• Neon-styled emoji skins (3 motion modes, standard hitbox)\n• 4 event reward modes & permanent offline collection archive\n• Optional anti-spam local reminders (ID/EN) + Settings toggle\n• Separate event skin slot to keep classic skins safe"
+  "notesId": "Rilis v1.2.1:\n• Perbaikan fair-spawn Laser Peringatan (selalu ada celah aman terhadap balok & Gate Wall)\n• Bebas jebakan sandwich Laser + Gate Wall dengan jeda waktu aman timbal-balik\n• Jarak antar-laser & celah Gate Wall lebih akurat mengikuti ukuran hitbox pemain\n• Spawn balok lebih rapi dan tidak menumpuk di area atas layar\n• Keterangan opsi Laser ON/OFF di Pengaturan lebih jelas (ID/EN) tanpa mengurangi skor, misi, atau pencapaian",
+  "notesEn": "Release v1.2.1:\n• Fair-spawn checks for Warning Lasers (always leaves a reachable safe lane against obstacles & Gate Walls)\n• Prevents Laser + Gate Wall sandwich traps with mutual breathing-room cooldowns\n• More accurate hitbox-based spacing for lasers and Gate Wall openings\n• Cleaner obstacle spawning that avoids stacking tightly near the top of the screen\n• Clearer Laser ON/OFF description in Settings (ID/EN) with full score, mission, and achievement progression"
 }
