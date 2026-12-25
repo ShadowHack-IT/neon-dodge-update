@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 4,
-  "latestVersionName": "1.2.1",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.3.0",
   "forceUpdate": false,
   "updateUrl": "https://shadowhack-it.itch.io/",
-  "notesId": "Rilis v1.2.1:\n• Perbaikan fair-spawn Laser Peringatan (selalu ada celah aman terhadap balok & Gate Wall)\n• Bebas jebakan sandwich Laser + Gate Wall dengan jeda waktu aman timbal-balik\n• Jarak antar-laser & celah Gate Wall lebih akurat mengikuti ukuran hitbox pemain\n• Spawn balok lebih rapi dan tidak menumpuk di area atas layar\n• Keterangan opsi Laser ON/OFF di Pengaturan lebih jelas (ID/EN) tanpa mengurangi skor, misi, atau pencapaian",
-  "notesEn": "Release v1.2.1:\n• Fair-spawn checks for Warning Lasers (always leaves a reachable safe lane against obstacles & Gate Walls)\n• Prevents Laser + Gate Wall sandwich traps with mutual breathing-room cooldowns\n• More accurate hitbox-based spacing for lasers and Gate Wall openings\n• Cleaner obstacle spawning that avoids stacking tightly near the top of the screen\n• Clearer Laser ON/OFF description in Settings (ID/EN) with full score, mission, and achievement progression"
+  "notesId": "Rilis v1.3.0:\n• Mode Ranked baru (Solo Ladder 100% offline: Bronze hingga Cyber Legend)\n• Panel Tangga Rank model anak tangga (tahan tombol Ranked untuk membuka, tap singkat untuk ON/OFF)\n• Logo/emblem neon unik di setiap tier Rank lengkap dengan penanda progres\n• Perbaikan fair-spawn Laser Peringatan & jeda aman terhadap balok/Gate Wall\n• Keterangan opsi Laser ON/OFF di Pengaturan lebih jelas (ID/EN)",
+  "notesEn": "Release v1.3.0:\n• New Ranked Mode (100% offline Solo Ladder: Bronze to Cyber Legend)\n• Staircase Rank Ladder panel (hold the Ranked button to open, short tap to toggle ON/OFF)\n• Custom neon emblems for every rank tier with clear progression markers\n• Fair-spawn checks for Warning Lasers with safe-lane & Gate Wall spacing\n• Clearer Laser ON/OFF description in Settings (ID/EN)"
 }
