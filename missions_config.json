@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "daily": [
+    {
+      "id": "d_e_rounds4_remote",
+      "tier": "EASY",
+      "metric": "ROUNDS_PLAYED",
+      "target": 4,
+      "rp": 10,
+      "title": { "id": "Main 4 Ronde", "en": "Play 4 Rounds" },
+      "desc": { "id": "Selesaikan 4 ronde mode klasik apa pun.", "en": "Finish 4 rounds in any classic mode." }
+    },
+    {
+      "id": "d_m_gold3_remote",
+      "tier": "MEDIUM",
+      "metric": "PICKUP_GOLD_ORB",
+      "target": 3,
+      "rp": 12,
+      "title": { "id": "Kolektor Gold Orb", "en": "Gold Orb Collector" },
+      "desc": { "id": "Ambil 3 Gold Orb dalam sehari.", "en": "Collect 3 Gold Orbs in one day." }
+    }
+  ],
+  "special": [
+    {
+      "id": "d_a_newyear_od",
+      "tier": "ACTION",
+      "metric": "OVERDRIVE_COUNT",
+      "target": 6,
+      "rp": 15,
+      "from": "2026-12-27",
+      "to": "2027-01-02",
+      "title": { "id": "Tahun Baru Overdrive", "en": "New Year Overdrive" },
+      "desc": { "id": "Misi spesial Tahun Baru: picu Overdrive 6 kali.", "en": "New Year special: trigger Overdrive 6 times." }
+    }
+  ],
+  "weekend": [
+    {
+      "id": "w_hyper_fest_remote",
+      "week": "2026-W52",
+      "metric": "SURVIVE_SEC",
+      "target": 45,
+      "modifiers": ["HYPER_SPEED", "FAST_OVERDRIVE"],
+      "title": { "id": "Festival Hyper", "en": "Hyper Festival" },
+      "badge": { "id": "Badge Festival Hyper", "en": "Hyper Festival Badge" },
+      "from": "2026-12-26",
+      "to": "2026-12-27"
+    }
+  ],
+  "mastery": [
+    {
+      "id": "m_gold100_remote",
+      "metric": "PICKUP_GOLD_ORB",
+      "target": 100,
+      "rp": 30,
+      "title": { "id": "Master Gold Orb", "en": "Gold Orb Master" },
+      "desc": { "id": "Kumpulkan total 100 Gold Orb seumur bermain.", "en": "Collect 100 Gold Orbs in total." }
+    }
+  ],
+  "weekly_rewards": {
+    "3": 15,
+    "5": 20,
+    "7": 30
+  },
+  "rp_overrides": {
+    "d_e_score60": 15,
+    "m_weekend4": 35
+  }
+}
