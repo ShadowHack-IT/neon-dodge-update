@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.3.0",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.4.0",
   "forceUpdate": false,
   "updateUrl": "https://shadowhack-it.itch.io/",
-  "notesId": "Rilis v1.3.0:\n• Mode Ranked baru (Solo Ladder 100% offline: Bronze hingga Cyber Legend)\n• Panel Tangga Rank model anak tangga (tahan tombol Ranked untuk membuka, tap singkat untuk ON/OFF)\n• Logo/emblem neon unik di setiap tier Rank lengkap dengan penanda progres\n• Perbaikan fair-spawn Laser Peringatan & jeda aman terhadap balok/Gate Wall\n• Keterangan opsi Laser ON/OFF di Pengaturan lebih jelas (ID/EN)",
-  "notesEn": "Release v1.3.0:\n• New Ranked Mode (100% offline Solo Ladder: Bronze to Cyber Legend)\n• Staircase Rank Ladder panel (hold the Ranked button to open, short tap to toggle ON/OFF)\n• Custom neon emblems for every rank tier with clear progression markers\n• Fair-spawn checks for Warning Lasers with safe-lane & Gate Wall spacing\n• Clearer Laser ON/OFF description in Settings (ID/EN)"
+  "notesId": "Rilis v1.4.0 (Ranked v2 & 5 Item Baru):\n• Ranked v2: 10 tier orisinal (Spark → Cyber Legend) dengan logo vektor, kecepatan 0.95×–1.38×, rumus RP bertahan hidup + performa + bonus harian +25 RP, & soft reset bulanan\n• Panel Ranked 3 Tab (tahan tombol Ranked): Tangga, Lemari (live preview, 7 slot kosmetik permanen & Stempel Musim), dan Riwayat (All-Time Peak + arsip Season 1 dst.)\n• 5 item/power-up baru: Gold Orb, Mini Core (5 dtk, ukuran 65%), Phase (tembus 3 dtk + kedip 0.8 dtk), Fever Surge, & Dash Charge + 4 efek suara baru\n• Perbaikan bug: pencatatan ronde saat pergantian bulan, pelepasan slot skin/bentuk klasik terhadap Event & Ranked, serta akurasi titik notifikasi tab Tangga vs Lemari",
+  "notesEn": "Release v1.4.0 (Ranked v2 & 5 New Items):\n• Ranked v2: 10 original tiers (Spark → Cyber Legend) with custom vector emblems, 0.95×–1.38× speed scaling, survival + performance RP formula, +25 RP daily bonus, & monthly soft resets\n• 3-Tab Ranked Panel (hold Ranked button): Ladder, Wardrobe (live preview, 7 permanent cosmetic slots & Season Stamps), and Seasons (All-Time Peak + Season 1+ archive)\n• 5 new bonus items: Gold Orb, Mini Core (5s, 65% size), Phase (3s pass-through + 0.8s blink), Fever Surge, & Dash Charge + 4 new SFX\n• Bug fixes: mid-run month rollover, classic skin/shape reset vs Event & Ranked slots, and Ladder vs Wardrobe notification dot accuracy"
 }
