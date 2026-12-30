@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "seasons": [
+    {
+      "season_id": "2026-12",
+      "season_label": "S1",
+      "theme_name": {
+        "id": "Inti Siber S1",
+        "en": "Cyber Core S1"
+      },
+      "rewards": [
+        {
+          "id": "s1_frost_frame",
+          "slot": "FRAME",
+          "min_tier": "NOVA",
+          "kind": "TEMPLATE",
+          "name": {
+            "id": "Bingkai Frost S1",
+            "en": "S1 Frost Frame"
+          },
+          "base": "HEX",
+          "style": "GRADIENT_PULSE",
+          "pattern": "HEX_GRID",
+          "fx": "GLOW_PULSE",
+          "colors": [
+            "#00E5FF",
+            "#B388FF"
+          ],
+          "anim": {
+            "type": "PULSE",
+            "speed": 1.4
+          }
+        },
+        {
+          "id": "s1_flame_core",
+          "slot": "SKIN",
+          "min_tier": "CYBER_LEGEND",
+          "kind": "SPRITE",
+          "name": {
+            "id": "Inti Api S1",
+            "en": "S1 Flame Core"
+          },
+          "image_url": "https://raw.githubusercontent.com/ShadowHack-IT/neon-dodge-update/refs/heads/main/ranked_assets/s1_flame_core.png",
+          "frames": 6,
+          "fps": 10,
+          "fallback_colors": [
+            "#FF3D00",
+            "#FFD740"
+          ],
+          "fx": "EVO_ORBIT",
+          "anim": {
+            "type": "TILT",
+            "speed": 1
+          }
+        },
+        {
+          "id": "s1_plasma_blade",
+          "slot": "SHAPE",
+          "min_tier": "APEX",
+          "kind": "VECTOR_PATH",
+          "name": {
+            "id": "Pedang Plasma S1",
+            "en": "S1 Plasma Blade"
+          },
+          "shape_path": "M 0 -1 L 0.42 -0.15 L 0.95 0.45 L 0.3 0.3 L 0 0.85 L -0.3 0.3 L -0.95 0.45 L -0.42 -0.15 Z",
+          "pattern": "ENERGY_CRACK",
+          "fx": "EVO_ORBIT",
+          "colors": [
+            "#00E5FF",
+            "#FF2E93"
+          ],
+          "fill_alpha": 0.85,
+          "stroke_width": 1.6,
+          "anim": {
+            "type": "TILT_PULSE",
+            "speed": 1.8
+          }
+        }
+      ]
+    }
+  ]
+}
