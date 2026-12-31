@@ -8,72 +8,60 @@
         "id": "Inti Siber S1",
         "en": "Cyber Core S1"
       },
+      "rewards": []
+    },
+    {
+      "season_id": "2027-01",
+      "season_label": "S2",
+      "theme_name": {
+        "id": "Tema S2",
+        "en": "S2 Theme"
+      },
       "rewards": [
         {
-          "id": "s1_frost_frame",
-          "slot": "FRAME",
-          "min_tier": "NOVA",
-          "kind": "TEMPLATE",
-          "name": {
-            "id": "Bingkai Frost S1",
-            "en": "S1 Frost Frame"
-          },
-          "base": "HEX",
-          "style": "GRADIENT_PULSE",
-          "pattern": "HEX_GRID",
-          "fx": "GLOW_PULSE",
-          "colors": [
-            "#00E5FF",
-            "#B388FF"
-          ],
-          "anim": {
-            "type": "PULSE",
-            "speed": 1.4
-          }
-        },
-        {
-          "id": "s1_flame_core",
+          "id": "s2_solar_core",
           "slot": "SKIN",
           "min_tier": "CYBER_LEGEND",
-          "kind": "SPRITE",
+          "kind": "TEMPLATE",
           "name": {
-            "id": "Inti Api S1",
-            "en": "S1 Flame Core"
+            "id": "Inti Matahari",
+            "en": "Solar Core"
           },
-          "image_url": "https://raw.githubusercontent.com/ShadowHack-IT/neon-dodge-update/refs/heads/main/ranked_assets/s1_flame_core.png",
-          "frames": 6,
-          "fps": 10,
-          "fallback_colors": [
+          "base": "CIRCLE",
+          "style": "GRADIENT_PULSE",
+          "pattern": "ENERGY_CRACK",
+          "colors": [
             "#FF3D00",
-            "#FFD740"
+            "#FFD740",
+            "#FF8A65"
           ],
-          "fx": "EVO_ORBIT",
+          "fx": "GLOW_PULSE",
           "anim": {
-            "type": "TILT",
-            "speed": 1
+            "type": "PULSE_ORBIT",
+            "speed": 2
           }
         },
         {
-          "id": "s1_plasma_blade",
-          "slot": "SHAPE",
+          "id": "s2_solar_core_v2",
+          "slot": "AURA",
           "min_tier": "APEX",
-          "kind": "VECTOR_PATH",
+          "kind": "TEMPLATE",
           "name": {
-            "id": "Pedang Plasma S1",
-            "en": "S1 Plasma Blade"
+            "id": "Inti Matahari",
+            "en": "Solar Core"
           },
-          "shape_path": "M 0 -1 L 0.42 -0.15 L 0.95 0.45 L 0.3 0.3 L 0 0.85 L -0.3 0.3 L -0.95 0.45 L -0.42 -0.15 Z",
-          "pattern": "ENERGY_CRACK",
-          "fx": "EVO_ORBIT",
+          "base": "CIRCLE",
+          "style": "NEON_RING",
+          "pattern": "STAR_FLAME",
           "colors": [
-            "#00E5FF",
-            "#FF2E93"
+            "#FFD740",
+            "#FF3D00",
+            "#FF8A65"
           ],
-          "fill_alpha": 0.85,
-          "stroke_width": 1.6,
+          "fx": "GLOW_PULSE",
           "anim": {
-            "type": "TILT_PULSE",
-            "speed": 1.8
+            "type": "PULSE_ORBIT",
+            "speed": 1.6
           }
         }
       ]
