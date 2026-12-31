@@ -11,6 +11,24 @@
       "desc": { "id": "Selesaikan 4 ronde mode klasik apa pun.", "en": "Finish 4 rounds in any classic mode." }
     },
     {
+      "id": "d_e_mini2_remote",
+      "tier": "EASY",
+      "metric": "PICKUP_MINI_CORE",
+      "target": 2,
+      "rp": 10,
+      "title": { "id": "Si Mungil Lincah", "en": "Tiny & Nimble" },
+      "desc": { "id": "Ambil 2 item Mini Core dalam sehari.", "en": "Collect 2 Mini Core pickups in one day." }
+    },
+    {
+      "id": "d_e_dashchg2_remote",
+      "tier": "EASY",
+      "metric": "PICKUP_DASH_CHARGE",
+      "target": 2,
+      "rp": 10,
+      "title": { "id": "Isi Ulang Dash", "en": "Dash Refill" },
+      "desc": { "id": "Ambil 2 item Dash Charge dalam sehari.", "en": "Collect 2 Dash Charge pickups in one day." }
+    },
+    {
       "id": "d_m_gold3_remote",
       "tier": "MEDIUM",
       "metric": "PICKUP_GOLD_ORB",
@@ -18,6 +36,42 @@
       "rp": 12,
       "title": { "id": "Kolektor Gold Orb", "en": "Gold Orb Collector" },
       "desc": { "id": "Ambil 3 Gold Orb dalam sehari.", "en": "Collect 3 Gold Orbs in one day." }
+    },
+    {
+      "id": "d_m_phase2_remote",
+      "tier": "MEDIUM",
+      "metric": "PICKUP_PHASE",
+      "target": 2,
+      "rp": 12,
+      "title": { "id": "Mode Hantu", "en": "Ghost Mode" },
+      "desc": { "id": "Ambil 2 item Phase dalam sehari.", "en": "Collect 2 Phase pickups in one day." }
+    },
+    {
+      "id": "d_m_fever2_remote",
+      "tier": "MEDIUM",
+      "metric": "PICKUP_FEVER_SURGE",
+      "target": 2,
+      "rp": 12,
+      "title": { "id": "Suntikan Fever", "en": "Fever Boost" },
+      "desc": { "id": "Ambil 2 item Fever Surge dalam sehari.", "en": "Collect 2 Fever Surge pickups in one day." }
+    },
+    {
+      "id": "d_a_laser60_remote",
+      "tier": "ACTION",
+      "metric": "SURVIVE_LASER_ON_SEC",
+      "target": 60,
+      "rp": 15,
+      "title": { "id": "Uji Nyali Laser", "en": "Laser Daredevil" },
+      "desc": { "id": "Bertahan 60 detik dengan Laser ON.", "en": "Survive 60 seconds with Lasers ON." }
+    },
+    {
+      "id": "d_a_hard_s3_remote",
+      "tier": "ACTION",
+      "metric": "SECTOR_HARD",
+      "target": 3,
+      "rp": 15,
+      "title": { "id": "Penembus Sektor Hard", "en": "Hard Sector Runner" },
+      "desc": { "id": "Capai Sektor 3 di mode Hard.", "en": "Reach Sector 3 in Hard mode." }
     }
   ],
   "special": [
@@ -28,9 +82,20 @@
       "target": 6,
       "rp": 15,
       "from": "2026-12-27",
-      "to": "2027-01-02",
+      "to": "2027-01-03",
       "title": { "id": "Tahun Baru Overdrive", "en": "New Year Overdrive" },
       "desc": { "id": "Misi spesial Tahun Baru: picu Overdrive 6 kali.", "en": "New Year special: trigger Overdrive 6 times." }
+    },
+    {
+      "id": "d_m_newyear_gold",
+      "tier": "MEDIUM",
+      "metric": "PICKUP_GOLD_ORB",
+      "target": 4,
+      "rp": 15,
+      "from": "2026-12-31",
+      "to": "2027-01-03",
+      "title": { "id": "Kilau Awal Tahun", "en": "New Year Sparkle" },
+      "desc": { "id": "Spesial Tahun Baru: kumpulkan 4 Gold Orb.", "en": "New Year special: collect 4 Gold Orbs." }
     }
   ],
   "weekend": [
@@ -44,6 +109,61 @@
       "badge": { "id": "Badge Festival Hyper", "en": "Hyper Festival Badge" },
       "from": "2026-12-26",
       "to": "2026-12-27"
+    },
+    {
+      "id": "w_newyear_sprint_w53",
+      "week": "2026-W53",
+      "metric": "OVERDRIVE_COUNT",
+      "target": 5,
+      "modifiers": ["HYPER_SPEED", "FAST_OVERDRIVE"],
+      "title": { "id": "Sprint Tahun Baru", "en": "New Year Sprint" },
+      "badge": { "id": "Badge Sprint 2027", "en": "2027 Sprint Badge" },
+      "from": "2027-01-02",
+      "to": "2027-01-03"
+    },
+    {
+      "id": "w_gold_tiny_w01",
+      "week": "2027-W01",
+      "metric": "PICKUP_GOLD_ORB",
+      "target": 8,
+      "modifiers": ["GOLD_RUSH", "MINI_CORE_ALL"],
+      "title": { "id": "Demam Emas Mini", "en": "Mini Gold Rush" },
+      "badge": { "id": "Badge Demam Emas", "en": "Gold Rush Badge" },
+      "from": "2027-01-09",
+      "to": "2027-01-10"
+    },
+    {
+      "id": "w_nodash_zen_w02",
+      "week": "2027-W02",
+      "metric": "GATE_WALL_PASSED",
+      "target": 15,
+      "modifiers": ["NO_DASH", "MINI_CORE_ALL"],
+      "title": { "id": "Presisi Tanpa Dash", "en": "Zero-Dash Precision" },
+      "badge": { "id": "Badge Presisi Mini", "en": "Mini Precision Badge" },
+      "from": "2027-01-16",
+      "to": "2027-01-17"
+    },
+    {
+      "id": "w_fever_chaos_w03",
+      "week": "2027-W03",
+      "metric": "SCORE_SINGLE",
+      "target": 250,
+      "modifiers": ["FAST_OVERDRIVE", "GOLD_RUSH"],
+      "title": { "id": "Pesta Skor Overdrive", "en": "Overdrive Score Fest" },
+      "badge": { "id": "Badge Pesta Skor", "en": "Score Fest Badge" },
+      "from": "2027-01-23",
+      "to": "2027-01-24"
+    },
+    {
+      "id": "w_pure_reflex_w04",
+      "week": "2027-W04",
+      "metric": "SURVIVE_SEC",
+      "target": 45,
+      "modifiers": ["HYPER_SPEED", "NO_DASH"],
+      "title": { "id": "Ujian Refleks Murni", "en": "Pure Reflex Test" },
+      "badge": { "id": "Badge Refleks Murni", "en": "Pure Reflex Badge" },
+      "from": "2027-01-30",
+      "to": "2027-01-31"
     }
   ],
   "mastery": [
@@ -53,7 +173,39 @@
       "target": 100,
       "rp": 30,
       "title": { "id": "Master Gold Orb", "en": "Gold Orb Master" },
-      "desc": { "id": "Kumpulkan total 100 Gold Orb seumur bermain.", "en": "Collect 100 Gold Orbs in total." }
+      "desc": { "id": "Kumpulkan total 100 Gold Orb sepanjang bermain.", "en": "Collect 100 Gold Orbs in total." }
+    },
+    {
+      "id": "m_phase50_remote",
+      "metric": "PICKUP_PHASE",
+      "target": 50,
+      "rp": 25,
+      "title": { "id": "Master Phase", "en": "Phase Master" },
+      "desc": { "id": "Ambil total 50 item Phase sepanjang bermain.", "en": "Collect 50 Phase pickups in total." }
+    },
+    {
+      "id": "m_mini50_remote",
+      "metric": "PICKUP_MINI_CORE",
+      "target": 50,
+      "rp": 25,
+      "title": { "id": "Master Mini Core", "en": "Mini Core Master" },
+      "desc": { "id": "Ambil total 50 item Mini Core sepanjang bermain.", "en": "Collect 50 Mini Core pickups in total." }
+    },
+    {
+      "id": "m_fever50_remote",
+      "metric": "PICKUP_FEVER_SURGE",
+      "target": 50,
+      "rp": 25,
+      "title": { "id": "Master Fever Surge", "en": "Fever Surge Master" },
+      "desc": { "id": "Ambil total 50 item Fever Surge sepanjang bermain.", "en": "Collect 50 Fever Surge pickups in total." }
+    },
+    {
+      "id": "m_dashchg50_remote",
+      "metric": "PICKUP_DASH_CHARGE",
+      "target": 50,
+      "rp": 25,
+      "title": { "id": "Master Dash Charge", "en": "Dash Charge Master" },
+      "desc": { "id": "Ambil total 50 item Dash Charge sepanjang bermain.", "en": "Collect 50 Dash Charge pickups in total." }
     }
   ],
   "weekly_rewards": {
